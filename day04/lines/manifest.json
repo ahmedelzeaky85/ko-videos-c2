@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 4,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "ko-c2-day04-s01",
+   "ko": "도덕적 판단은 쉽지 않습니다.",
+   "ar": "الحكم الأخلاقي مش سهل",
+   "bytes": 24768
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "ko-c2-day04-s02",
+   "ko": "두 가지 가치가 충돌할 때가 있습니다.",
+   "ar": "في أوقات قيمتين بيتعارضوا",
+   "bytes": 23232
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "ko-c2-day04-s03",
+   "ko": "자유와 안전 사이에서 고민합니다.",
+   "ar": "بنحتار بين الحرية والأمان",
+   "bytes": 31104
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "ko-c2-day04-s04",
+   "ko": "결과를 중시하는 관점도 있습니다.",
+   "ar": "في منظور بيركز على النتايج",
+   "bytes": 21504
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "ko-c2-day04-s05",
+   "ko": "의도를 중시하는 관점도 있습니다.",
+   "ar": "وفي منظور بيركز على النية",
+   "bytes": 21888
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "ko-c2-day04-s06",
+   "ko": "누구의 이익을 우선할지 정해야 합니다.",
+   "ar": "لازم نحدد مصلحة مين الأول",
+   "bytes": 25728
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "ko-c2-day04-s07",
+   "ko": "소수자의 권리를 보호해야 합니다.",
+   "ar": "حقوق الأقلية لازم تتضمن",
+   "bytes": 22272
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "ko-c2-day04-s08",
+   "ko": "다수결이 항상 옳지는 않습니다.",
+   "ar": "الأغلبية مش دايماً صح",
+   "bytes": 21888
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "ko-c2-day04-s09",
+   "ko": "책임의 범위를 정하는 것도 어렵습니다.",
+   "ar": "تحديد نطاق المسؤولية صعب كمان",
+   "bytes": 24768
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "ko-c2-day04-s10",
+   "ko": "미래 세대에 대한 의무도 있습니다.",
+   "ar": "في واجب تجاه الأجيال الجاية",
+   "bytes": 22848
+  },
+  {
+   "line": 11,
+   "file": "day04-line011.mp3",
+   "sentence_id": "ko-c2-day04-s11",
+   "ko": "투명한 논의가 필요합니다.",
+   "ar": "محتاجين نقاش شفاف",
+   "bytes": 19392
+  },
+  {
+   "line": 12,
+   "file": "day04-line012.mp3",
+   "sentence_id": "ko-c2-day04-s12",
+   "ko": "예외를 인정하면 기준이 흔들립니다.",
+   "ar": "لو قبلنا استثناءات المعيار يهتز",
+   "bytes": 26304
+  },
+  {
+   "line": 13,
+   "file": "day04-line013.mp3",
+   "sentence_id": "ko-c2-day04-s13",
+   "ko": "그래도 맥락을 무시할 수 없습니다.",
+   "ar": "بس مينفعش نتجاهل السياق",
+   "bytes": 23232
+  },
+  {
+   "line": 14,
+   "file": "day04-line014.mp3",
+   "sentence_id": "ko-c2-day04-s14",
+   "ko": "윤리 교육은 판단력을 키웁니다.",
+   "ar": "التعليم الأخلاقي بينمي الحكم",
+   "bytes": 21888
+  },
+  {
+   "line": 15,
+   "file": "day04-line015.mp3",
+   "sentence_id": "ko-c2-day04-s15",
+   "ko": "저는 근거를 설명하는 태도를 중시합니다.",
+   "ar": "أنا بهتم إننا نشرح أسبابنا",
+   "bytes": 48192
+  }
+ ]
+}
