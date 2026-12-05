@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 21,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "ko-c2-day21-s01",
+   "ko": "데이터는 새로운 자원이 되었습니다.",
+   "ar": "البيانات بقت مورد جديد",
+   "bytes": 22464
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "ko-c2-day21-s02",
+   "ko": "무료 서비스의 대가는 개인정보입니다.",
+   "ar": "تمن الخدمات المجانية بياناتك",
+   "bytes": 30528
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "ko-c2-day21-s03",
+   "ko": "행동 데이터가 예측 모델의 원료가 됩니다.",
+   "ar": "بيانات السلوك مادة لنماذج التنبؤ",
+   "bytes": 33408
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "ko-c2-day21-s04",
+   "ko": "예측은 판매되고 거래됩니다.",
+   "ar": "التوقعات بتتباع وتتداول",
+   "bytes": 50112
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "ko-c2-day21-s05",
+   "ko": "이용자는 대가를 충분히 알지 못합니다.",
+   "ar": "المستخدم مش عارف الثمن كفاية",
+   "bytes": 26688
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "ko-c2-day21-s06",
+   "ko": "약관은 지나치게 복잡합니다.",
+   "ar": "الشروط معقدة أوي",
+   "bytes": 25344
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "ko-c2-day21-s07",
+   "ko": "동의의 실질성이 문제입니다.",
+   "ar": "جدية الموافقة مشكلة",
+   "bytes": 24384
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "ko-c2-day21-s08",
+   "ko": "설계를 통한 유도가 존재합니다.",
+   "ar": "في توجيه عن طريق التصميم",
+   "bytes": 31104
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "ko-c2-day21-s09",
+   "ko": "규제는 기술보다 늦습니다.",
+   "ar": "التنظيم أبطأ من التقنية",
+   "bytes": 80448
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "ko-c2-day21-s10",
+   "ko": "데이터 이동권이 대안이 될 수 있습니다.",
+   "ar": "حق نقل البيانات ممكن يكون حل",
+   "bytes": 26112
+  },
+  {
+   "line": 11,
+   "file": "day21-line011.mp3",
+   "sentence_id": "ko-c2-day21-s11",
+   "ko": "익명화 기술도 완벽하지 않습니다.",
+   "ar": "تقنيات إخفاء الهوية مش كاملة",
+   "bytes": 21504
+  },
+  {
+   "line": 12,
+   "file": "day21-line012.mp3",
+   "sentence_id": "ko-c2-day21-s12",
+   "ko": "감독 기관의 전문성이 필요합니다.",
+   "ar": "محتاجين خبرة في جهات الرقابة",
+   "bytes": 21312
+  },
+  {
+   "line": 13,
+   "file": "day21-line013.mp3",
+   "sentence_id": "ko-c2-day21-s13",
+   "ko": "윤리적 설계 원칙이 필요합니다.",
+   "ar": "محتاجين مبادئ تصميم أخلاقية",
+   "bytes": 20544
+  },
+  {
+   "line": 14,
+   "file": "day21-line014.mp3",
+   "sentence_id": "ko-c2-day21-s14",
+   "ko": "시민의 인식 제고가 중요합니다.",
+   "ar": "توعية المواطنين مهمة",
+   "bytes": 24384
+  },
+  {
+   "line": 15,
+   "file": "day21-line015.mp3",
+   "sentence_id": "ko-c2-day21-s15",
+   "ko": "저는 최소 수집 원칙을 지지합니다.",
+   "ar": "أنا بدعم مبدأ الحد الأدنى من الجمع",
+   "bytes": 26688
+  }
+ ]
+}
