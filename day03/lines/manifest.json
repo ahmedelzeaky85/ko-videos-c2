@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 3,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day03-line001.mp3",
+   "sentence_id": "ko-c2-day03-s01",
+   "ko": "우리는 무엇을 알 수 있습니까?",
+   "ar": "إيه اللي نقدر نعرفه؟",
+   "bytes": 20544
+  },
+  {
+   "line": 2,
+   "file": "day03-line002.mp3",
+   "sentence_id": "ko-c2-day03-s02",
+   "ko": "경험과 이성이 지식의 두 원천입니다.",
+   "ar": "التجربة والعقل مصدرين للمعرفة",
+   "bytes": 33984
+  },
+  {
+   "line": 3,
+   "file": "day03-line003.mp3",
+   "sentence_id": "ko-c2-day03-s03",
+   "ko": "감각은 때때로 우리를 속입니다.",
+   "ar": "الحواس ساعات بتخدعنا",
+   "bytes": 28224
+  },
+  {
+   "line": 4,
+   "file": "day03-line004.mp3",
+   "sentence_id": "ko-c2-day03-s04",
+   "ko": "확신과 지식은 다릅니다.",
+   "ar": "اليقين مختلف عن المعرفة",
+   "bytes": 18048
+  },
+  {
+   "line": 5,
+   "file": "day03-line005.mp3",
+   "sentence_id": "ko-c2-day03-s05",
+   "ko": "증거의 기준을 물어야 합니다.",
+   "ar": "لازم نسأل عن معيار الدليل",
+   "bytes": 18048
+  },
+  {
+   "line": 6,
+   "file": "day03-line006.mp3",
+   "sentence_id": "ko-c2-day03-s06",
+   "ko": "과학적 지식도 잠정적입니다.",
+   "ar": "المعرفة العلمية مؤقتة كمان",
+   "bytes": 25152
+  },
+  {
+   "line": 7,
+   "file": "day03-line007.mp3",
+   "sentence_id": "ko-c2-day03-s07",
+   "ko": "반증 가능성이 과학의 특징입니다.",
+   "ar": "إمكانية التكذيب سمة العلم",
+   "bytes": 23424
+  },
+  {
+   "line": 8,
+   "file": "day03-line008.mp3",
+   "sentence_id": "ko-c2-day03-s08",
+   "ko": "해석은 관점에 따라 달라집니다.",
+   "ar": "التفسير بيختلف حسب المنظور",
+   "bytes": 31104
+  },
+  {
+   "line": 9,
+   "file": "day03-line009.mp3",
+   "sentence_id": "ko-c2-day03-s09",
+   "ko": "언어가 사고의 한계를 만듭니다.",
+   "ar": "اللغة بتحط حدود للتفكير",
+   "bytes": 24384
+  },
+  {
+   "line": 10,
+   "file": "day03-line010.mp3",
+   "sentence_id": "ko-c2-day03-s10",
+   "ko": "전통적 권위에 의문을 제기할 수 있습니다.",
+   "ar": "ممكن نسأل في السلطة التقليدية",
+   "bytes": 26688
+  },
+  {
+   "line": 11,
+   "file": "day03-line011.mp3",
+   "sentence_id": "ko-c2-day03-s11",
+   "ko": "회의주의는 지적 겸손입니다.",
+   "ar": "الشك تواضع فكري",
+   "bytes": 32064
+  },
+  {
+   "line": 12,
+   "file": "day03-line012.mp3",
+   "sentence_id": "ko-c2-day03-s12",
+   "ko": "하지만 실천에서는 결정이 필요합니다.",
+   "ar": "بس في العمل لازم قرار",
+   "bytes": 35712
+  },
+  {
+   "line": 13,
+   "file": "day03-line013.mp3",
+   "sentence_id": "ko-c2-day03-s13",
+   "ko": "불확실성 속에서 판단해야 합니다.",
+   "ar": "لازم نحكم وسط عدم اليقين",
+   "bytes": 53184
+  },
+  {
+   "line": 14,
+   "file": "day03-line014.mp3",
+   "sentence_id": "ko-c2-day03-s14",
+   "ko": "지식은 사회적으로 구성됩니다.",
+   "ar": "المعرفة بتتبني اجتماعياً",
+   "bytes": 21888
+  },
+  {
+   "line": 15,
+   "file": "day03-line015.mp3",
+   "sentence_id": "ko-c2-day03-s15",
+   "ko": "저는 열린 질문을 유지하려 합니다.",
+   "ar": "أنا بحاول أسيب الأسئلة مفتوحة",
+   "bytes": 38784
+  }
+ ]
+}
