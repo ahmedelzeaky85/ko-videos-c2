@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 23,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "ko-c2-day23-s01",
+   "ko": "다양성은 조직의 강점이 됩니다.",
+   "ar": "التنوع بيبقى قوة للمؤسسة",
+   "bytes": 24768
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "ko-c2-day23-s02",
+   "ko": "하지만 갈등 관리가 필요합니다.",
+   "ar": "بس محتاج إدارة للخلافات",
+   "bytes": 32064
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "ko-c2-day23-s03",
+   "ko": "포용 정책은 형식에 그치기 쉽습니다.",
+   "ar": "سياسات الشمول بتبقى شكلية بسهولة",
+   "bytes": 27264
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "ko-c2-day23-s04",
+   "ko": "지표로 확인해야 합니다.",
+   "ar": "لازم نتحقق بالمؤشرات",
+   "bytes": 19392
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "ko-c2-day23-s05",
+   "ko": "채용에서의 편향을 줄여야 합니다.",
+   "ar": "لازم نقلل التحيز في التوظيف",
+   "bytes": 23232
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "ko-c2-day23-s06",
+   "ko": "리더십의 다양성이 중요합니다.",
+   "ar": "تنوع القيادة مهم",
+   "bytes": 21312
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "ko-c2-day23-s07",
+   "ko": "소수자의 목소리를 제도화해야 합니다.",
+   "ar": "لازم نؤسس لصوت الأقليات",
+   "bytes": 25728
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "ko-c2-day23-s08",
+   "ko": "교육과 훈련이 효과적입니다.",
+   "ar": "التعليم والتدريب فعالين",
+   "bytes": 17472
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "ko-c2-day23-s09",
+   "ko": "문화적 차이를 설명하는 안내가 필요합니다.",
+   "ar": "محتاجين إرشاد يشرح الفروق الثقافية",
+   "bytes": 26688
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "ko-c2-day23-s10",
+   "ko": "갈등 조정 절차를 마련하세요.",
+   "ar": "جهزوا إجراءات لفض الخلافات",
+   "bytes": 21312
+  },
+  {
+   "line": 11,
+   "file": "day23-line011.mp3",
+   "sentence_id": "ko-c2-day23-s11",
+   "ko": "성과 평가의 공정성을 점검해야 합니다.",
+   "ar": "لازم نراجع عدالة تقييم الأداء",
+   "bytes": 24768
+  },
+  {
+   "line": 12,
+   "file": "day23-line012.mp3",
+   "sentence_id": "ko-c2-day23-s12",
+   "ko": "다양성은 비용이 아니라 투자입니다.",
+   "ar": "التنوع مش تكلفة، ده استثمار",
+   "bytes": 30144
+  },
+  {
+   "line": 13,
+   "file": "day23-line013.mp3",
+   "sentence_id": "ko-c2-day23-s13",
+   "ko": "시간이 걸리는 과정입니다.",
+   "ar": "دي عملية محتاجة وقت",
+   "bytes": 17664
+  },
+  {
+   "line": 14,
+   "file": "day23-line014.mp3",
+   "sentence_id": "ko-c2-day23-s14",
+   "ko": "지속적인 모니터링이 필요합니다.",
+   "ar": "محتاجين متابعة مستمرة",
+   "bytes": 21888
+  },
+  {
+   "line": 15,
+   "file": "day23-line015.mp3",
+   "sentence_id": "ko-c2-day23-s15",
+   "ko": "저는 실질적 포용을 지지합니다.",
+   "ar": "أنا بدعم الشمول الحقيقي",
+   "bytes": 36672
+  }
+ ]
+}
